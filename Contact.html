@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Johnny's Pizza — Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container">
+      <h1 class="logo">Johnny's Pizza</h1>
+      <nav class="nav">
+         <a href="Index.html" class="nav-link">Home</a>
+        <a href="About Us.html" class="nav-link">About Us</a>
+        <a href="Contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Questions, orders, or feedback? Send us a message below.</p>
+
+      <form id="contactForm" onsubmit="return handleContactSubmit(event)">
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Phone</label>
+        <input type="tel" id="phone" placeholder="+256...">
+
+        <label>Message</label>
+        <textarea id="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <section class="contact-info">
+        <h3>Visit or call</h3>
+        <p>Address: 12 Pizza Lane, Kampala</p>
+        <p>Phone: <a href="tel:+256701000000">+256 701 000 000</a></p>
+        <p>Email: <a href="mailto:orders@johnnyspizza.example">orders@johnnyspizza.example</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>© Johnny's Pizza — 2025</p>
+      <div class="social">
+        <a href="https://facebook.com" target="_blank">Facebook</a> |
+        <a href="https://instagram.com" target="_blank">Instagram</a> |
+        <a href="mailto:orders@johnnyspizza.example">orders@johnnyspizza.example</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
